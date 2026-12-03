@@ -1,0 +1,1 @@
+ID: 1111, Nombre: aaa, Capacidad Maxima de personas: 55, Costo: 23.0, Anio de instalacion: 23, Fabricante asociado: ID fabricante: 2, Razon social: Vekoma, Pais: Paises Bajos, Anio fundacion: 1926, Email: contacto@vekoma.example - 2323.0 metros
